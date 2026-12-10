@@ -15,6 +15,7 @@ Conversión de protocolos de laboratorio e investigación a **SOPs (Procedimient
 | `docs/` | Flujo de trabajo y decisiones del equipo. |
 | `INVENTARIO.md` | Lista de todos los protocolos, su estado y quién los tiene asignados. |
 | `CLAUDE.md` | Instrucciones para los agentes de IA (Claude) que trabajan en este repo. |
+| `.claude/skills/` | Skills para Claude creados por el equipo. Claude Code los carga solo al abrir el repo. |
 
 ## Cómo se trabaja
 

@@ -14,6 +14,11 @@ Este repositorio convierte protocolos de laboratorio en SOPs con calidad GxP. Lo
 - Antes de dar un SOP por terminado, revisalo contra `plantillas/checklist-revision-gxp.md`.
 - Actualizá `INVENTARIO.md` cuando cambie el estado de un protocolo.
 
+## Skills
+
+- Los skills del equipo están en `.claude/skills/`. Si uno cubre la tarea pedida, usalo.
+- Para crear un skill nuevo, seguí el formato de `.claude/skills/README.md` y agregalo a su tabla.
+
 ## Flujo de git
 
 - Una rama por SOP: `sop/<área>-<nombre-corto>`.
